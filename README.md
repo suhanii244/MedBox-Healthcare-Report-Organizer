@@ -64,8 +64,6 @@ To design a simple and user-friendly experience that allows individuals and fami
 - **View Presentation:** https://docs.google.com/presentation/d/1oaCHtPzvOKFv-BuZqjEZOqudmoOp0mlBMuyljqGaTEo/edit?usp=sharing
 - **Mobile Prototype:** https://www.figma.com/proto/TA7CRwBitvc4t27O9zCcxN/MedBox-App?node-id=289-78&p=f&viewport=214%2C147%2C0.18&t=3fkBasMx5cXK3JWC-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=289%3A78&page-id=0%3A1
 - **Desktop Prototype:** https://www.figma.com/proto/TA7CRwBitvc4t27O9zCcxN/MedBox-App?node-id=95-53&p=f&viewport=69%2C302%2C0.11&t=jmDHDV7ZlvdfNEBX-1&scaling=contain&content-scaling=fixed&starting-point-node-id=95%3A53&page-id=81%3A2
-- **Project Explanation video:** https://drive.google.com/file/d/1Nf9BhC6jGCn81G09T3Y5pIjXu_QntgnW/view?usp=drivesdk
-- **Internship Experience and Feedback Video:** https://drive.google.com/file/d/1dKfAq8OicVB2hdaTbLSSNdabcDPmp2AV/view?usp=drivesdk
 
 ## 📝Project Scope
 
